@@ -1,0 +1,26 @@
+# Python 虚拟环境（体积庞大，不需要上传）
+.venv/
+venv/
+env/
+
+# 训练数据（运行时自动下载）
+data/
+
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 编辑器/IDE 临时文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS 系统文件
+.DS_Store
+
+# 模型检查点（如果后续保存模型权重）
+*.pt
+*.pth
+*.ckpt
